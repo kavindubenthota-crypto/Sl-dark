@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0a0a0f;
+    color: #e0e0e0;
+}
+header {
+    background: linear-gradient(90deg, #0f0f17, #111119, #0f0f17);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #222;
+}
+header h1 {
+    margin: 0;
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff;
+}
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #111119;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.1);
+}
+h2 {
+    color: #00e6e6;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background: #0d0d14;
+    color: #0ff;
+}
+.contact-form button {
+    padding: 10px 20px;
+    background: #00cccc;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #000;
+    font-weight: bold;
+}
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #999;
+    font-size: 14px;
+}
+.blog-list .post {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #111119;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,255,255,0.1);
+}
+.blog-list .post h3 a {
+    color: #0ff;
+    text-decoration: none;
+}
+.blog-list .post h3 a:hover {
+    text-shadow: 0 0 10px #0ff;
+}
